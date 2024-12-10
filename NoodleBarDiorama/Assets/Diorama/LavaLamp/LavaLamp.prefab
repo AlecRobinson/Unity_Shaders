@@ -781,7 +781,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 2700
+  m_VersionIndex: 3790
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -804,7 +804,7 @@ MonoBehaviour:
   m_Rotation: {x: 0, y: 0, z: 0, w: 1}
   m_PivotLocation: 1
   m_PivotPosition: {x: 0, y: 0, z: 0}
-  m_UnmodifiedMeshVersion: 2700
+  m_UnmodifiedMeshVersion: 3790
   m_ShapeBox:
     m_Center: {x: 0.18953092, y: 0.34423217, z: 0.40263963}
     m_Extent: {x: 0.25, y: 0.5, z: 0.25}
@@ -5638,7 +5638,7 @@ MeshRenderer:
   m_RenderingLayerMask: 257
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ffb8c64d6302a7941967361c42834b4f, type: 2}
+  - {fileID: 2100000, guid: 6d473c33997686b49be13891d82e68d5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8639,7 +8639,7 @@ MeshRenderer:
   m_RenderingLayerMask: 257
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ffb8c64d6302a7941967361c42834b4f, type: 2}
+  - {fileID: 2100000, guid: 6d473c33997686b49be13891d82e68d5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

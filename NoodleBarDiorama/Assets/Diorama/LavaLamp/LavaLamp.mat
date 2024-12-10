@@ -49,6 +49,22 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _NormalFromTexture_3e6638556f3647ed8e244859a4cc902b_Texture_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: ccc9f6d24fd407440b7d6e200a4c5932, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_071a5d32174f41ba93123a32ba786804_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 70a03fb2ef91d74428c244307e124f9d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_10f9e01e8e644ac08a453fa7c4b1bc69_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 299ed3eab708bac4cb1d0f13ad571e59, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_1bde6c393eb34853a8c72fe268032fa1_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: ccc9f6d24fd407440b7d6e200a4c5932, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_dbcbb520f3c146f7af64170ccfffcdd7_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: 70a03fb2ef91d74428c244307e124f9d, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -114,5 +130,5 @@ Material:
     m_Colors:
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
-    - _LavaColour: {r: 1, g: 0, b: 0.81928396, a: 0}
+    - _LavaColour: {r: 0.05013609, g: 0, b: 1, a: 0}
   m_BuildTextureStacks: []
