@@ -1,6 +1,8 @@
+//https://www.patreon.com/posts/45320078
+//https://www.youtube.com/watch?app=desktop&v=aLzUJRQHLWc&t=0s
 
 Shader "Alec/Tessellation" {
-    /*
+    
     Properties {
         _FactorEdge("Edge factors", Vector) = (1, 1, 1, 0)
         _FactorInside("Inside factor", Float) = 1
@@ -20,7 +22,15 @@ Shader "Alec/Tessellation" {
             #pragma fragment Fragment
             //#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
             //#include "Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/Lighting.hlsl"
+            #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+            //#include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/VertMesh.hlsl"
+            //#include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/VaryingMesh.hlsl"
+            #include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/ShaderPass.cs.hlsl"
+            #include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/FragInputs.hlsl"
+            #include "Packages/com.unity.render-pipelines.high-definition/Runtime/ShaderLibrary/ShaderVariables.hlsl"
      
+            float3 _FactorEdge;
+            float _FactorInside;
 
             struct Attributes {
                 float3 positionOS : POSITION;
@@ -122,5 +132,5 @@ Shader "Alec/Tessellation" {
         ENDHLSL
         }
     }
-    */
+   
 }
