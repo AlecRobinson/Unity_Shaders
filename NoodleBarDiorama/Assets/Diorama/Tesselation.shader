@@ -2,7 +2,7 @@
 //https://www.youtube.com/watch?app=desktop&v=aLzUJRQHLWc&t=0s
 
 Shader "Alec/Tessellation" {
-    
+    /*
     Properties {
         _FactorEdge("Edge factors", Vector) = (1, 1, 1, 0)
         _FactorInside("Inside factor", Float) = 1
@@ -132,5 +132,5 @@ Shader "Alec/Tessellation" {
         ENDHLSL
         }
     }
-   
+   */
 }

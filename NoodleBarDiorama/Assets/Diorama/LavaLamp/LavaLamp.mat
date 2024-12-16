@@ -24,7 +24,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: LavaLamp
-  m_Shader: {fileID: -6465566751694194690, guid: 3783c69f58732a247a6917fe97ea490f,
+  m_Shader: {fileID: -6465566751694194690, guid: 180a29047d47cee47a10a9c1c880c1fd,
     type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -128,6 +128,7 @@ Material:
     - _ZTestTransparent: 4
     - _ZWrite: 0
     m_Colors:
+    - _BubbleColour: {r: 1, g: 0.8245815, b: 0, a: 0}
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
     - _LavaColour: {r: 0.46226418, g: 0.2411025, b: 0, a: 0}
