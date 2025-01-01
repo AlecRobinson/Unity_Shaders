@@ -7,66 +7,63 @@ public class AnimationScript : MonoBehaviour
     public Animator HatchController;
     public Animator BowlController;
     AnimationClip[] hatchClips;
-    AnimationClip[] bowlClips;
     public bool inAnimation;
-    public bool bowlAnimation;
 
     public float waitTime;
-    public float bowlWaitTime;
     public float startTime;
-    public float bowlStartTime;
+
+    public bool cameraAtTable = false;
+    public bool noodlesOnTable = false;
+
+    public GameObject bowl;
 
     private void Start()
     {
-        //Collecting all animation clips
+        //Collecting the hatch animation clips
         hatchClips = HatchController.runtimeAnimatorController.animationClips;
-        bowlClips = BowlController.runtimeAnimatorController.animationClips;
     }
 
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space) && !inAnimation)
+        if (cameraAtTable && !noodlesOnTable)  //Only animate if the player is at the table
         {
-            if (!HatchController.GetBool("OpenHatch"))
+            if (Input.GetKeyDown(KeyCode.Space) && !inAnimation)
             {
-                HatchController.SetBool("OpenHatch", true);
-                waitTime = hatchClips[0].length / 2;
-                startTime = Time.time;
-                
-                inAnimation = true;
+                if (!HatchController.GetBool("OpenHatch"))
+                {
+                    HatchController.SetBool("OpenHatch", true);
+                    waitTime = hatchClips[0].length / 2;
+                    startTime = Time.time;
+
+                    inAnimation = true;
+                }
+            }
+
+            if (inAnimation)
+            {
+                if ((Time.time - waitTime) >= startTime)
+                {
+                    BowlController.SetBool("SlideBowl", true);
+                }
+
+                //Finshed all animation
+                if (Time.time - (waitTime * 3) >= startTime)
+                {
+                    inAnimation = false;
+                    HatchController.SetBool("OpenHatch", false);
+                    noodlesOnTable = true;
+                }
             }
         }
 
-        if(inAnimation)
+        if (cameraAtTable && noodlesOnTable)  //Player wants to eat noodles
         {
-            if ((Time.time - waitTime) >= startTime)
+            if (Input.GetKeyDown(KeyCode.E))
             {
-                BowlController.SetBool("SlideBowl", true);
-                //bowlWaitTime = bowlClips[0].length / 2;
-                //bowlStartTime = Time.time;
-
-                //bowlAnimation = true;
-            }
-
-            //Finshed all animation
-            if (Time.time - (waitTime * 3) >= startTime)
-            {
-                inAnimation = false;
-                HatchController.SetBool("OpenHatch", false);
+                Instantiate(bowl, BowlController.gameObject.transform.position, BowlController.gameObject.transform.rotation);
+                Destroy(BowlController.gameObject);
             }
         }
-
-        //if (bowlAnimation)
-        //{
-        //    //Finshed all animation
-        //    if (Time.time - (bowlWaitTime) >= bowlStartTime)
-        //    {
-        //        Vector3 bowl = BowlController.gameObject.transform.position;
-        //        bowlAnimation = false;
-        //        BowlController.SetBool("SlideBowl", false);
-        //        BowlController.gameObject.transform.position = bowl; 
-        //    }
-        //}
     }
 }
