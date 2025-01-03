@@ -51,7 +51,11 @@
             "m_Id": "c0db42b0d8ee419c82fa41b74e583fd1"
         }
     ],
-    "m_GroupDatas": [],
+    "m_GroupDatas": [
+        {
+            "m_Id": "2f7925e17f0947a39a6e69c90415d991"
+        }
+    ],
     "m_StickyNoteDatas": [],
     "m_Edges": [
         {
@@ -361,6 +365,17 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.GroupData",
+    "m_ObjectId": "2f7925e17f0947a39a6e69c90415d991",
+    "m_Title": "Increasing Size of Tile",
+    "m_Position": {
+        "x": 10.0,
+        "y": 10.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.NormalMaterialSlot",
     "m_ObjectId": "388a85959eaa43e8a9291ae6b05b6130",
     "m_Id": 0,
@@ -388,7 +403,7 @@
     "m_Type": "UnityEditor.ShaderGraph.SampleTexture2DNode",
     "m_ObjectId": "3b17285d450342c1b96bd3f77f8a2c80",
     "m_Group": {
-        "m_Id": ""
+        "m_Id": "2f7925e17f0947a39a6e69c90415d991"
     },
     "m_Name": "Sample Texture 2D",
     "m_DrawState": {
@@ -1024,17 +1039,17 @@
     "m_Type": "UnityEditor.ShaderGraph.TilingAndOffsetNode",
     "m_ObjectId": "c0db42b0d8ee419c82fa41b74e583fd1",
     "m_Group": {
-        "m_Id": ""
+        "m_Id": "2f7925e17f0947a39a6e69c90415d991"
     },
     "m_Name": "Tiling And Offset",
     "m_DrawState": {
-        "m_Expanded": true,
+        "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -683.0,
-            "y": 289.0,
-            "width": 208.00003051757813,
-            "height": 326.0
+            "x": -549.0,
+            "y": 273.0,
+            "width": 142.0,
+            "height": 94.0
         }
     },
     "m_Slots": [
@@ -1056,7 +1071,7 @@
         "scale"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {

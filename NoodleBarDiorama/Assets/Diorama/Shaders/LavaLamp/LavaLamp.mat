@@ -139,8 +139,9 @@ Material:
     - _ZTestTransparent: 4
     - _ZWrite: 0
     m_Colors:
-    - _BubbleColour: {r: 1, g: 0.8245815, b: 0, a: 0}
+    - _BubbleColour: {r: 4, g: 1.0582423, b: 0, a: 0}
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
     - _LavaColour: {r: 0.46226418, g: 0.2411025, b: 0, a: 0}
+    - _LiquidColour: {r: 1, g: 0.41553438, b: 0, a: 0.572549}
   m_BuildTextureStacks: []

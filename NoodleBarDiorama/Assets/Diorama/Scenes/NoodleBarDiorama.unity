@@ -24,7 +24,7 @@ RenderSettings:
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
-  m_AmbientMode: 4
+  m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
   m_SkyboxMaterial: {fileID: 0}
   m_HaloStrength: 0.5
@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.12811698, g: 0.15874435, b: 0.21011212, a: 1}
+  m_IndirectSpecularColor: {r: 262.38358, g: 325.10843, b: 430.30963, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1671,6 +1671,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: LavaLamp (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3198098292531650829, guid: 7e5d4677d556d9e4fb4c0bc97a8636d4,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4227267073455986820, guid: 7e5d4677d556d9e4fb4c0bc97a8636d4,
         type: 3}
       propertyPath: m_Mesh
@@ -1739,6 +1744,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: RoofLight (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2575369008738381580, guid: 76c51c664bb8b374fa80e2f0f629c678,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3979991088160959018, guid: 76c51c664bb8b374fa80e2f0f629c678,
         type: 3}
@@ -1853,6 +1863,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: RoofLight (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2575369008738381580, guid: 76c51c664bb8b374fa80e2f0f629c678,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3979991088160959018, guid: 76c51c664bb8b374fa80e2f0f629c678,
         type: 3}
@@ -5098,6 +5113,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: NoodleBowl (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 4215979350069753647, guid: 5a69154d3e828a6459bf7dce0aa17988,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4215979350069979919, guid: 5a69154d3e828a6459bf7dce0aa17988,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -5147,6 +5167,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773015026041322053, guid: 5a69154d3e828a6459bf7dce0aa17988,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11593,6 +11618,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6773015026041322053, guid: 5a69154d3e828a6459bf7dce0aa17988,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13995,6 +14025,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tankard (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4748897520401661500, guid: 541fd2cc2471b9a42b1ed89cabdec0af,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4914700279533199809, guid: 541fd2cc2471b9a42b1ed89cabdec0af,
         type: 3}
       propertyPath: m_Mesh
@@ -14014,7 +14049,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 893886650}
+      objectReference: {fileID: 2045212439}
     - target: {fileID: 7033968283843543492, guid: 541fd2cc2471b9a42b1ed89cabdec0af,
         type: 3}
       propertyPath: m_Mesh
@@ -15957,7 +15992,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 1565228172}
+      objectReference: {fileID: 1031497656}
     - target: {fileID: 7033968283843543492, guid: 541fd2cc2471b9a42b1ed89cabdec0af,
         type: 3}
       propertyPath: m_Mesh
@@ -16814,7 +16849,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 1989731412}
+      objectReference: {fileID: 1509425955}
     - target: {fileID: 5167395612189788189, guid: 47df797190c0b234dbc508b531b7b1b1,
         type: 3}
       propertyPath: m_Mesh
@@ -16879,7 +16914,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 900641872}
+      objectReference: {fileID: 476765164}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18474,6 +18509,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773015026041322053, guid: 5a69154d3e828a6459bf7dce0aa17988,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -20727,7 +20767,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 2045212439}
+      objectReference: {fileID: 1565228172}
     - target: {fileID: 7033968283843543492, guid: 541fd2cc2471b9a42b1ed89cabdec0af,
         type: 3}
       propertyPath: m_Mesh
@@ -22619,7 +22659,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 1989731412}
+      objectReference: {fileID: 1790307422}
     - target: {fileID: 5167395612189788189, guid: 47df797190c0b234dbc508b531b7b1b1,
         type: 3}
       propertyPath: m_Mesh
@@ -22684,7 +22724,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 900641872}
+      objectReference: {fileID: 1325576369}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24388,6 +24428,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoofLight (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2575369008738381580, guid: 76c51c664bb8b374fa80e2f0f629c678,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3979991088160959018, guid: 76c51c664bb8b374fa80e2f0f629c678,
         type: 3}
       propertyPath: m_Mesh
@@ -24681,7 +24726,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 1989731412}
+      objectReference: {fileID: 459532370}
     - target: {fileID: 5167395612189788189, guid: 47df797190c0b234dbc508b531b7b1b1,
         type: 3}
       propertyPath: m_Mesh
@@ -24746,7 +24791,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 900641872}
+      objectReference: {fileID: 370656000}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26058,6 +26103,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773015026041322053, guid: 5a69154d3e828a6459bf7dce0aa17988,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
