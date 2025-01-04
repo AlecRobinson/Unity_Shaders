@@ -15,9 +15,10 @@ public class CameraMovement : MonoBehaviour
         otherAnimation = GetComponent<AnimationScript>();
     }
 
-    // Update is called once per frame
+
     void Update()
     {
+        //Space to sit down. B to stand up.
         if (Input.GetKeyDown(KeyCode.Space) && atTable == false)
         {
             CameraMoveToTable();
@@ -28,7 +29,7 @@ public class CameraMovement : MonoBehaviour
         }
     }
 
-    //IEnumerator used to allow for smooth animation between menus
+    //IEnumerator used to allow for smooth animation between positions
     public void CameraMoveToTable()
     {
         StartCoroutine(CameraMovement2());
@@ -38,6 +39,7 @@ public class CameraMovement : MonoBehaviour
         StartCoroutine(CameraMovement3());
     }
 
+    //Two movements. sitting at table and standing up in room
     IEnumerator CameraMovement2()
     {
         cameraMove.Play("CameraMoveTable");

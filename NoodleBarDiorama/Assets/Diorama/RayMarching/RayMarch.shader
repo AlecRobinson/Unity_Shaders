@@ -1,7 +1,3 @@
-// Upgrade NOTE: commented out 'float3 _WorldSpaceCameraPos', a built-in variable
-
-// Upgrade NOTE: commented out 'float3 _WorldSpaceCameraPos', a built-in variable
-
 Shader "Unlit/RayMarch"
 {
     Properties 
@@ -20,8 +16,6 @@ Shader "Unlit/RayMarch"
             #pragma fragment frag
 
             #include "UnityCG.cginc"
-
-            // float3 _WorldSpaceCameraPos;
 
             struct appdata_t
             {
@@ -51,6 +45,7 @@ Shader "Unlit/RayMarch"
                 return o;
             }
 
+            //Sets up a sphere and plane ready for the ray march
             float GetDist(float3 p)
             {
                 float4 s = float4(0, 1, 6, 1); // Sphere: center (0, 1, 6), radius 1
@@ -60,6 +55,7 @@ Shader "Unlit/RayMarch"
                 return min(sphereDist, planeDist);
             }
 
+            //Perform a ray march function using the camera position and ray direction
             float RayMarch(float3 ro, float3 rd)
             {
                 float dO = 0.0;
@@ -74,6 +70,7 @@ Shader "Unlit/RayMarch"
                 return dO;
             }
 
+            //Calcualte the normals of the points hit to apply lighting
             float3 GetNormal(float3 p)
             {
                 float d = GetDist(p);
@@ -88,6 +85,7 @@ Shader "Unlit/RayMarch"
                 return normalize(n);
             }
 
+            //Calculate the lighting of the object to give 3d effect using time as a changing variable
             float GetLight(float3 p)
             {
                 float3 lightPos = float3(0, 5, 6);
@@ -103,6 +101,7 @@ Shader "Unlit/RayMarch"
                 return dif;
             }
 
+            //Main body of shader
             float4 frag(v2f i) : SV_Target
             {
                 float2 uv = (i.uv - 0.5) * (_Resolution.xy / _Resolution.y);
@@ -110,12 +109,11 @@ Shader "Unlit/RayMarch"
                 float3 col = float3(0, 0, 0);
 
                 float3 ro = float3(0, 1, 0); // Camera position
-                //float3 ro = _WorldSpaceCameraPos;
                 float3 rd = normalize(float3(uv.x, uv.y, 1.0)); // Ray direction
 
                 float d = RayMarch(ro, rd);
 
-                float3 p = ro + rd * d;
+                float3 p = ro + rd * d;     //Calculate the point
 
                 float dif = GetLight(p);
                 col = float3(dif, dif, dif);
@@ -124,7 +122,6 @@ Shader "Unlit/RayMarch"
                 dif = max(0.0, 1.0 - d / 100.0); // Example lighting/diffuse calculation
                 col = col.rgb * dif; // Multiply color by brightness
 
-                //col = pow(col, float3(0.4545)); // Gamma correction
                 return float4(col, 1.0);
             }
             ENDCG

@@ -28,11 +28,11 @@ public class AnimationScript : MonoBehaviour
     {
         if (cameraAtTable && !noodlesOnTable)  //Only animate if the player is at the table
         {
-            if (Input.GetKeyDown(KeyCode.Space) && !inAnimation)
+            if (Input.GetKeyDown(KeyCode.Space) && !inAnimation)        //Animate if space has been pressed
             {
                 if (!HatchController.GetBool("OpenHatch"))
                 {
-                    HatchController.SetBool("OpenHatch", true);
+                    HatchController.SetBool("OpenHatch", true);     //Start hatch animation
                     waitTime = hatchClips[0].length / 2;
                     startTime = Time.time;
 
@@ -40,9 +40,9 @@ public class AnimationScript : MonoBehaviour
                 }
             }
 
-            if (inAnimation)
+            if (inAnimation)    
             {
-                if ((Time.time - waitTime) >= startTime)
+                if ((Time.time - waitTime) >= startTime)            //Half way through hatch movment slide the bowl
                 {
                     BowlController.SetBool("SlideBowl", true);
                 }

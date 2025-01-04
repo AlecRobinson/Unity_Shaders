@@ -968,6 +968,7 @@ GameObject:
   - component: {fileID: 126452362}
   - component: {fileID: 126452361}
   - component: {fileID: 126452360}
+  - component: {fileID: 126452364}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -1055,12 +1056,25 @@ Transform:
   m_GameObject: {fileID: 126452359}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.931265, y: 4.7295017, z: 39.29}
+  m_LocalPosition: {x: -8.931265, y: 4.7295017, z: 49.77}
   m_LocalScale: {x: 10, y: 10, z: 10}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &126452364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 126452359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1288f5a90a71ea4da4777573bc63f04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rayMarchCube: {fileID: 126452359}
 --- !u!43 &187185514
 Mesh:
   m_ObjectHideFlags: 0
@@ -2399,7 +2413,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!135 &360971954
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2480,9 +2494,9 @@ Transform:
   m_GameObject: {fileID: 360971953}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.499, y: 4.8, z: 0.236}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: -11.499, y: 4.8, z: 29.15}
+  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
